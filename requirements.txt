@@ -1,0 +1,46 @@
+# ============================================
+# Water Cooling Temperature Prediction System
+# Requirements File
+# ============================================
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Web Application Framework
+streamlit>=1.20.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=1.5.0
+openpyxl>=3.0.0  # For reading Excel files
+
+# Scientific Computing
+scipy>=1.10.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.0.0  # Optional: for interactive plots
+
+# Utilities
+tqdm>=4.64.0  # Progress bars
+psutil>=5.9.0  # System monitoring
+
+# Optional: Jupyter Support (for development)
+jupyter>=1.0.0
+ipykernel>=6.20.0
+
+# Optional: Model Export and Deployment
+onnx>=1.12.0
+onnxruntime>=1.13.0
+
+# Development Tools (optional)
+pytest>=7.2.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Note: If using CUDA, install PyTorch with CUDA support:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# (Replace cu118 with your CUDA version, e.g., cu121 for CUDA 12.1)

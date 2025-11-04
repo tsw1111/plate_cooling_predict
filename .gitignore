@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+best_model_checkpoint.pt
+trained_model.pt
+temp_model.pt
+temp_vis_model.pt
+improved_trained_model.pt
+best_tuned_model.pt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# Data files (uncomment if you don't want to track data)
+# data/
+# *.xlsx
+# *.json
+# *.csv
+
+# Logs
+*.log
+logs/
+
+# Streamlit
+.streamlit/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+*.bak
+*~
+.directory
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Model outputs
+outputs/
+results/
+checkpoints/
+
+# Documentation builds
+docs/_build/
+docs/_static/
+docs/_templates/
