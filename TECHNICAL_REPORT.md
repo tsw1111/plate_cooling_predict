@@ -560,8 +560,8 @@ See `requirements.txt` for complete list with versions.
 ---
 
 **Document Version**: 1.0
-**Last Updated**: 2025-11-03
-**DOI**: https://doi.org/10.5281/zenodo.17515101
+**Last Updated**: 2025-11-04
+**DOI**: https://doi.org/10.5281/zenodo.17519458
 
 ---
 

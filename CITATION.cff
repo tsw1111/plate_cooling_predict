@@ -3,14 +3,14 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "Deep Learning-Based Temperature Prediction for Industrial Water Cooling Systems: A Hybrid CNN-MLP Approach"
 version: 1.0.0
-date-released: 2025-01-15
+date-released: 2025-11-04
 authors:
   - family-names: "[siwen tong]"
     email: tong0211@ahut.edu.cn
     affiliation: "[School of Metallurgic Engineering, Anhui University of Technology, Ma'anshan, Anhui, 243002, China]"
     orcid: "https://orcid.org/0009-0002-6220-3017"
-repository-code: "https://github.com/tsw1111/plate-cooling-predict"
-url: "https://github.com/tsw1111/plate-cooling-predict"
+repository-code: "https://github.com/tsw1111/plate_cooling_predict"
+url: "https://github.com/tsw1111/plate_cooling_predict"
 abstract: |
     Abstract
     Accurate prediction of temperature distributions in industrial water-cooling systems is crucial for optimizing thermal management, improving energy efficiency, and ensuring product quality. We propose a hybrid deep learning framework that integrates Convolutional Neural Networks (CNNs) and Multi-Layer Perceptrons (MLPs) to predict spatial temperature fields in water-cooled industrial processes. The model jointly processes pre-cooling temperature grids and process parameters through an end-to-end architecture that incorporates batch normalization, residual connections, adaptive learning rate scheduling, gradient clipping, and early stopping. A composite weighted MSE–MAE loss function enhances both robustness and sensitivity to large deviations. Experimental results on industrial cooling datasets demonstrate high predictive accuracy, achieving a Mean Absolute Error below 8 temperature units, a Mean Squared Error below 95, and an R² exceeding 0.95. The model exhibits strong generalization across varying operating conditions with minimal overfitting (training R² = 0.967, validation R² = 0.952) and delivers real-time inference within 100 ms on CPU. This hybrid CNN–MLP approach effectively captures complex spatial–parameter relationships, offering a computationally efficient and accurate alternative to conventional physics-based simulations.
@@ -20,7 +20,7 @@ keywords:
   - Residual Connections
   - Adaptive Learning Rate
 license: MIT
-doi: XXXXXX
+doi: https://doi.org/10.5281/zenodo.17519458
 preferred-citation:
   type: software
   title: "Deep Learning-Based Temperature Prediction for Industrial Water Cooling Systems: A Hybrid CNN-MLP Approach"
@@ -28,5 +28,5 @@ preferred-citation:
     - family-names: "[siwen tong]"
   year: 2025
   version: 1.0.0
-  doi: XXXXXX
-  url: "https://github.com/tsw1111/plate-cooling-predict"
+  doi: https://doi.org/10.5281/zenodo.17519458
+  url: "https://github.com/tsw1111/plate_cooling_predict"

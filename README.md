@@ -46,7 +46,7 @@ The system consists of three main components:
 
 ```bash
 # Clone the repository
-git clone https://github.com/tsw1111/plate-cooling-predict.git
+git clone https://github.com/tsw1111/plate_cooling_predict.git
 cd tsw1111
 
 # Install dependencies
@@ -167,8 +167,8 @@ If you use this code in your research, please cite:
   title = {Water Cooling Temperature Prediction System},
   author = {Your Name},
   year = {2025},
-  url = {https://github.com/tsw1111/plate-cooling-predict.git},
-  doi = {XXXXXX}
+  url = {https://github.com/tsw1111/plate_cooling_predict.git},
+  doi = {https://doi.org/10.5281/zenodo.17519458}
 }
 ```
 
